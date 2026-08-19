@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Alves | Portfólio Profissional</title>
+  <meta name="description" content="Portfólio pessoal de Pedro Alves - estudante de TI e futuro desenvolvedor de software.">
+
+  <!-- Fontes do Google Fonts: Fraunces (serifada, para títulos) e Inter (sans-serif, para texto corrido) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra fina que mostra o progresso de rolagem da página (feedback visual) -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===================== CABEÇALHO / MENU FIXO ===================== -->
+  <!-- O menu fica fixo no topo em todas as seções, conforme exigido na atividade -->
+  <header class="site-header" id="topo">
+    <div class="header-inner">
+      <a href="#topo" class="logo">PA<span class="logo-dot">.</span></a>
+
+      <!-- Botão hambúrguer, visível apenas em telas pequenas (controlado via JS) -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#sobre" class="nav-link">Sobre mim</a>
+        <a href="#formacao" class="nav-link">Formação</a>
+        <a href="#portfolio" class="nav-link">Portfólio</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <!-- Botão de alternância de tema claro/escuro -->
+        <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+          <span class="theme-icon">◐</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO / ABERTURA ===================== -->
+    <section class="hero">
+      <!-- Blobs decorativos animados, apenas efeito visual (não interferem no conteúdo) -->
+      <div class="hero-blob hero-blob-a" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-b" aria-hidden="true"></div>
+
+      <div class="hero-grid reveal">
+        <p class="eyebrow">Estudante de TI &amp; Futuro Desenvolvedor de Software</p>
+        <h1 class="hero-title">Pedro Alves</h1>
+        <p class="hero-lede">
+          Gosto de entender como as coisas funcionam por dentro antes de construir algo em
+          cima — é essa curiosidade que me trouxe da lógica para o código.
+        </p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary">Ver portfólio</a>
+          <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+        </div>
+      </div>
+      <!-- Divisor decorativo em forma de "circuito" -->
+      <svg class="circuit-divider" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 30 H220 V10 H320 V50 H460 V30 H620 V10 H760 V50 H900 V30 H1050 V10 H1200" />
+        <circle cx="220" cy="30" r="4"></circle>
+        <circle cx="460" cy="30" r="4"></circle>
+        <circle cx="900" cy="30" r="4"></circle>
+      </svg>
+    </section>
+
+    <!-- ===================== SOBRE MIM ===================== -->
+    <section id="sobre" class="section">
+      <div class="section-inner">
+        <p class="eyebrow reveal">01 — Apresentação</p>
+        <h2 class="section-title reveal">Sobre mim</h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Tenho 26 anos e moro em Uberaba, Minas Gerais. Atualmente curso
+              <strong>Engenharia Elétrica</strong> e <strong>Sistemas de Informação</strong>
+              simultaneamente, unindo tecnologia, lógica e resolução de problemas em duas
+              frentes que se complementam mais do que parecem à primeira vista.
+            </p>
+            <p>
+              Tenho interesse profissional na área de programação e desenvolvimento de
+              software, e busco aprimorar constantemente meus conhecimentos, adquirindo
+              novas experiências práticas — como este próprio portfólio.
+            </p>
+            <p>
+              Fora do teclado, gosto de jogar futebol e videogame — dois hobbies que, no fim
+              das contas, também exigem estratégia e trabalho em equipe.
+            </p>
+          </div>
+
+          <!-- Lista de "fatos rápidos", útil para quem está escaneando a página -->
+          <ul class="fact-list reveal">
+            <li><span class="fact-label">Localização</span><span>Uberaba, MG</span></li>
+            <li><span class="fact-label">Idade</span><span>26 anos</span></li>
+            <li><span class="fact-label">Área</span><span>TI &amp; Elétrica</span></li>
+            <li><span class="fact-label">Foco atual</span><span>Programação &amp; Software</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FORMAÇÃO ===================== -->
+    <!-- Aqui a ordem cronológica é informação real, por isso faz sentido usar uma timeline numerada -->
+    <section id="formacao" class="section section-alt">
+      <div class="section-inner">
+        <p class="eyebrow reveal">02 — Trajetória</p>
+        <h2 class="section-title reveal">Formação</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-tag">Em andamento</span>
+              <h3>Sistemas de Informação</h3>
+              <p class="timeline-meta">Uninter — 6º semestre</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-tag">Em andamento</span>
+              <h3>Engenharia Elétrica</h3>
+              <p class="timeline-meta">Facthus — 7º semestre</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-tag">Concluído</span>
+              <h3>Técnico em Eletrônica</h3>
+              <p class="timeline-meta">SENAI</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-tag">Concluído</span>
+              <h3>Aprendizagem em Instalações Elétricas Industriais</h3>
+              <p class="timeline-meta">SENAI</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFÓLIO ===================== -->
+    <section id="portfolio" class="section">
+      <div class="section-inner">
+        <p class="eyebrow reveal">03 — Trabalhos</p>
+        <h2 class="section-title reveal">Portfólio</h2>
+        <p class="section-lede reveal">
+          Uma seleção de projetos de estudo e trabalhos comerciais que já desenvolvi.
+        </p>
+
+        <h3 class="portfolio-subtitle reveal">Projetos no GitHub</h3>
+        <div class="card-grid" id="githubProjects">
+          <!-- Cards preenchidos via JavaScript (ver script.js) a partir de um array de dados -->
+        </div>
+
+        <h3 class="portfolio-subtitle reveal">Landing pages publicadas (Netlify)</h3>
+        <p class="section-lede small reveal">
+          Páginas criadas sob demanda para clientes que trabalham com tráfego pago e orgânico.
+        </p>
+        <div class="card-grid" id="netlifyProjects">
+          <!-- Cards preenchidos via JavaScript (ver script.js) a partir de um array de dados -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section id="contato" class="section section-alt">
+      <div class="section-inner">
+        <p class="eyebrow reveal">04 — Fale comigo</p>
+        <h2 class="section-title reveal">Contato</h2>
+
+        <div class="contact-grid">
+
+          <!-- Formulário com validação obrigatória em JavaScript (ver script.js) -->
+          <form id="contactForm" class="contact-form reveal" novalidate>
+            <div class="form-field">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+              <span class="error-message" id="erroNome"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="email">E-mail</label>
+              <input type="text" id="email" name="email" placeholder="voce@exemplo.com">
+              <span class="error-message" id="erroEmail"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+              <span class="error-message" id="erroMensagem"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+          </form>
+
+          <div class="contact-info reveal">
+            <p>Prefere falar por outro canal? Também estou por aqui:</p>
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:alvbusiness07@gmail.com">✉ alvbusiness07@gmail.com</a>
+              </li>
+              <li>
+                <a href="https://github.com/ph-alv" target="_blank" rel="noopener noreferrer">⌥ github.com/ph-alv</a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/" target="_blank" rel="noopener noreferrer">in LinkedIn — Pedro Alves</a>
+              </li>
+              <li>
+                <a href="https://instagram.com/ph.alves7" target="_blank" rel="noopener noreferrer">◎ @ph.alves7</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== MODAL DE CONFIRMAÇÃO DE ENVIO ===================== -->
+  <!-- Escondido por padrão via CSS, exibido pelo JS após envio simulado com sucesso -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box" role="alertdialog" aria-live="polite">
+      <p class="modal-icon">✓</p>
+      <h3>Mensagem enviada com sucesso!</h3>
+      <p>Obrigado pelo contato — retorno em breve.</p>
+      <button class="btn btn-primary" id="modalClose">Fechar</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="anoAtual"></span> Pedro Alves. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
